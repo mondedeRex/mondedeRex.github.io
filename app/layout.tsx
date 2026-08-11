@@ -3,18 +3,18 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://mondedeRex.github.io"),
-  title: "[YOUR NAME] — AI Researcher",
-  description: "Personal academic website of [YOUR NAME], an AI Ph.D. student working on [YOUR RESEARCH AREAS].",
+  title: "Yuhan Fu — AI Researcher",
+  description: "Personal academic website of Yuhan Fu, an incoming Ph.D. student studying multi-agent systems and their economics.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: "[YOUR NAME] — AI Researcher",
-    description: "AI Ph.D. student · Research, publications, and projects.",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "[YOUR NAME] — AI Researcher" }],
+    title: "Yuhan Fu — AI Researcher",
+    description: "Incoming AI Ph.D. student · Research, publications, and projects.",
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Yuhan Fu — AI Researcher" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "[YOUR NAME] — AI Researcher",
-    description: "AI Ph.D. student · Research, publications, and projects.",
+    title: "Yuhan Fu — AI Researcher",
+    description: "Incoming AI Ph.D. student · Research, publications, and projects.",
     images: ["/og.jpg"],
   },
 };
