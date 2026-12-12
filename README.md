@@ -1,25 +1,14 @@
-# Academic Personal Website
+# Yuhan Fu · Academic homepage
 
-A clean, responsive academic homepage for an incoming AI Ph.D. student. It includes research interests, publications, projects, education, internships, news, and contact information.
+[mondederex.github.io](https://mondederex.github.io/) is a static site built with React and vinext.
 
-## 回填个人信息（最常用）
+- Edit the profile and paper records in `app/site-content.ts`. The `equal` list controls the contribution markers. The displayed venue can differ from the year of the arXiv citation.
+- The layout and paper illustrations live in `app/page.tsx`. Styles are in `app/globals.css`.
+- The social preview is `public/og.jpg` (1200 × 630). Update the image version in `app/layout.tsx` when replacing it.
 
-只需编辑 `app/site-content.ts`。搜索 `[` 即可找到所有占位符：姓名、学校、导师、方向、论文、项目、教育和实习经历都集中在这里。
+## Development
 
-1. 将头像命名为 `profile.jpg` 放进 `public/`，再把 `profilePhoto` 改为 `"/profile.jpg"`。
-2. 将简历命名为 `cv.pdf` 放进 `public/`。
-3. 在 `app/site-content.ts` 中替换邮箱、GitHub 用户名和 Scholar 链接。
-4. 在 `app/layout.tsx` 中替换网页标题与搜索引擎描述里的占位符。
+Use Node.js 22.13+ and pnpm 11. Run `pnpm install --frozen-lockfile`, then `pnpm dev`.
+Run `pnpm lint`, `pnpm exec tsc --noEmit --incremental false`, and `pnpm test` before publishing.
 
-数组中的论文、项目和经历可以直接复制一项后修改，也可以整段删除。每次推送到 `main` 分支后，GitHub Pages 会自动更新。
-
-## 本地预览
-
-```bash
-pnpm install
-pnpm dev
-```
-
-## 发布
-
-仓库 Settings → Pages → Build and deployment → Source 选择 **GitHub Actions**。之后推送到 `main` 即会自动部署。
+Pushes to `main` trigger the GitHub Pages workflow, which builds and deploys `dist/client`.

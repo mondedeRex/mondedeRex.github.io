@@ -1,124 +1,47 @@
-// ================================================================
-// EDIT THIS FILE TO PERSONALIZE YOUR WEBSITE.
-// Replace every value wrapped in [SQUARE BRACKETS].
-// For your photo: put profile.jpg in /public and set profilePhoto to "/profile.jpg".
-// ================================================================
+export const person = {
+  name: "Yuhan Fu",
+  chineseName: "符宇涵",
+  institution: "Tsinghua University",
+  email: "fuyh23@mails.tsinghua.edu.cn",
+  github: "https://github.com/mondedeRex",
+  interests: "Multi-agent systems and language models",
+  bio: "I’m an undergraduate at Tsinghua University, where I’ll begin my Ph.D. in fall 2027.",
+  focus: "I study how AI agents interact and how language models respond to people. My recent work looks at how sponsored content changes an answer and whether readers find it useful.",
+};
 
-export const siteContent = {
-  person: {
-    name: "YUHAN FU",
-    shortName: "YUHAN FU",
-    initials: "YF",
-    status: "Incoming Ph.D. Student · Fall 2027",
-    role: "Incoming Ph.D. Student in agent system",
-    institution: "TSINGHUA UNIVERSITY",
-    bio: "I study how intelligent systems can reason, learn, and collaborate reliably. My work sits at multi-agent system and their economics.",
-    currentFocus: "I am currently exploring [YOUR CURRENT RESEARCH QUESTION] — with a particular interest in methods that are both principled and useful in the real world.",
-    availability: "Open to collaboration",
-    email: "fuyh23@mails.tsinghua.edu.cn",
-    googleScholar: "https://scholar.google.com/",
-    profilePhoto: "",
+export const papers = [
+  {
+    id: "pricing",
+    title: "Evaluating and Pricing Advertisements in AI-Generated Responses",
+    authors: ["John L. Turner-Smith", "Zimeng Huang", "Yuhan Fu", "Yihang Zhang", "Tonghan Wang"],
+    equal: ["Zimeng Huang", "Yuhan Fu"],
+    venue: "AAAI 2027",
+    arxiv: "2607.27686",
+    category: "cs.AI",
+    key: "turnersmith2026evaluating",
+    summary: "We simulate how readers decide whether to click an ad, then use those estimates to set prices that encourage truthful bids. Our evaluator matched human preferences in 86% of pairwise comparisons.",
   },
-  links: [
-    { label: "Email", href: "mailto:fuyh23@mails.tsinghua.edu.cn", external: false },
-    { label: "GitHub", href: "https://github.com/mondedeRex", external: true },
-    { label: "Scholar", href: "https://scholar.google.com/", external: true },
-    { label: "CV", href: "/cv.pdf", external: true },
-  ],
-  news: [
-    { date: "2027.09", text: "Starting my Ph.D. journey at Tsinghua University." },
-    { date: "2027.06", text: "Will Graduate from Tsinghua University with bachelor's degree." },
-    { date: "2026.03", text: "[Add a recent paper, award, internship, or project update.]" },
-  ],
-  research: {
-    intro: "My long-term goal is to build AI systems that are capable, trustworthy, and aligned with how people actually work and think.",
-    areas: [
-      {
-        title: "[Research Area One]",
-        description: "Describe the central problem you study, why it matters, and the perspective you bring to it in two concise sentences.",
-        keywords: ["Keyword", "Method", "Application"],
-      },
-      {
-        title: "[Research Area Two]",
-        description: "Describe a second research direction. Focus on the question, not just a list of techniques or fashionable terms.",
-        keywords: ["Keyword", "Method", "Application"],
-      },
-      {
-        title: "[Research Area Three]",
-        description: "Describe an emerging interest or the broader impact you hope your research will have over the next few years.",
-        keywords: ["Keyword", "Method", "Application"],
-      },
-    ],
+  {
+    id: "pila",
+    title: "PILA: Plug-and-Play Insertion for LLM-native Advertising",
+    authors: ["Zhaowei Zhang", "Yuhan Fu", "Yihang Zhang", "Xiaohan Liu", "Ceyao Zhang", "Xiaoyuan Zhang", "Yipeng Kang", "Tonghan Wang", "Yaodong Yang"],
+    equal: ["Zhaowei Zhang", "Yuhan Fu"],
+    venue: "Preprint · 2026",
+    arxiv: "2607.25590",
+    category: "cs.CL",
+    key: "zhang2026pila",
+    summary: "PILA rewrites an existing answer to include sponsored content. It lets developers adjust how prominent the ad is without changing the language model or the workflow that produced the answer.",
   },
-  publications: [
-    {
-      year: "2026",
-      venue: "[CONFERENCE / JOURNAL]",
-      status: "[ORAL / SPOTLIGHT / ACCEPTED]",
-      title: "[Your Paper Title Goes Here]",
-      authors: "[Your Name], [Co-author One], [Co-author Two]",
-      links: [
-        { label: "Paper", href: "#" },
-        { label: "Code", href: "#" },
-        { label: "Project", href: "#" },
-      ],
-    },
-    {
-      year: "2025",
-      venue: "[CONFERENCE / JOURNAL]",
-      status: "",
-      title: "[Another Paper Title — Duplicate or Remove This Entry]",
-      authors: "[Your Name], [Co-author One], [Co-author Two]",
-      links: [
-        { label: "Paper", href: "#" },
-        { label: "Code", href: "#" },
-      ],
-    },
-  ],
-  projects: [
-    {
-      title: "[Project Name]",
-      type: "Research system",
-      year: "2026",
-      monogram: "01",
-      description: "A one- or two-sentence explanation of what you built, the problem it solves, and the most meaningful result.",
-      stack: ["PyTorch", "Python", "LLMs"],
-      href: "#",
-    },
-    {
-      title: "[Open-source Project]",
-      type: "Open source",
-      year: "2025",
-      monogram: "02",
-      description: "Showcase a useful tool, reproduction, benchmark, or engineering project. Add numbers when you have them.",
-      stack: ["Python", "Evaluation", "Open Source"],
-      href: "#",
-    },
-  ],
-  experience: [
-    {
-      period: "2026 — Present",
-      type: "Education",
-      role: "Ph.D. in [PROGRAM NAME]",
-      organization: "[YOUR UNIVERSITY]",
-      location: "[CITY, COUNTRY]",
-      description: "Advisor: Prof. [ADVISOR NAME]. Researching [YOUR PRIMARY RESEARCH TOPIC].",
-    },
-    {
-      period: "2022 — 2026",
-      type: "Education",
-      role: "[B.Eng. / B.Sc. / M.Sc.] in [MAJOR]",
-      organization: "[PREVIOUS UNIVERSITY]",
-      location: "[CITY, COUNTRY]",
-      description: "GPA: [X.XX/4.00]. Honors: [SCHOLARSHIP / AWARD / RANKING].",
-    },
-    {
-      period: "2025",
-      type: "Research internship",
-      role: "[RESEARCH INTERN / ENGINEERING INTERN]",
-      organization: "[LAB OR COMPANY]",
-      location: "[CITY OR REMOTE]",
-      description: "Worked on [PROJECT / RESEARCH TOPIC], advised by [MENTOR]. Add one concrete outcome or metric.",
-    },
-  ],
-} as const;
+];
+
+export function bibtex(paper: (typeof papers)[number]) {
+  return `@misc{${paper.key},
+  title = {{${paper.title}}},
+  author = {${paper.authors.join(" and ")}},
+  year = {2026},
+  eprint = {${paper.arxiv}},
+  archivePrefix = {arXiv},
+  primaryClass = {${paper.category}},
+  url = {https://arxiv.org/abs/${paper.arxiv}}
+}`;
+}

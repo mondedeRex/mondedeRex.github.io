@@ -1,28 +1,26 @@
 import type { Metadata } from "next";
+import { person } from "./site-content";
 import "./globals.css";
 
+const title = `${person.name} (${person.chineseName}) — ${person.institution}`;
+const description = `${person.name} studies multi-agent systems and language models at ${person.institution}. Read research papers on advertising in AI-generated answers.`;
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://mondedeRex.github.io"),
-  title: "Yuhan Fu — AI Researcher",
-  description: "Personal academic website of Yuhan Fu, an incoming Ph.D. student studying multi-agent systems and their economics.",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://mondederex.github.io"),
+  title,
+  description,
+  alternates: { canonical: "/" },
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: "Yuhan Fu — AI Researcher",
-    description: "Incoming AI Ph.D. student · Research, publications, and projects.",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Yuhan Fu — AI Researcher" }],
+    type: "profile",
+    title,
+    description,
+    url: "/",
+    images: [{ url: "/og.jpg?v=2", width: 1200, height: 630, alt: `${person.name} — ${person.interests}` }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Yuhan Fu — AI Researcher",
-    description: "Incoming AI Ph.D. student · Research, publications, and projects.",
-    images: ["/og.jpg"],
-  },
+  twitter: { card: "summary_large_image", title, description, images: ["/og.jpg?v=2"] },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return (
-    <html lang="en">
-      <body>{children}</body>
-    </html>
-  );
+  return <html lang="en"><body>{children}</body></html>;
 }
